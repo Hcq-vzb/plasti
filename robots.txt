@@ -52,4 +52,4 @@ Disallow: /ar/fancybox/
 Disallow: /en/images/
 Disallow: /ar/images/
 
-Sitemap: https://www.plasticmoldinghub.com/sitemap.xml
+Sitemap: https://plasticmoldinghub.com/sitemap.xml
